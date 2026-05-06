@@ -1,0 +1,26 @@
+# Dataset
+data/
+
+# Training runs & weights
+runs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# Anaconda / venv
+.conda/
+env/
+venv/
+
+# Output images
+output_*
+
+# Model weights (large files)
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db
